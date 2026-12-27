@@ -10,16 +10,38 @@ import {
   X,
   MapPin,
   Activity,
+  type LucideProps,
 } from 'lucide-react';
-import { contact, services, projects, projectPath, servicePath, type Project, type Service } from './content';
+import {
+  contact,
+  general,
+  icons,
+  projectPath,
+  projects,
+  projectsOf,
+  servicePath,
+  servicePhoto,
+  services,
+  servicesOf,
+  type Project,
+  type Service,
+} from './content';
 import type { Page } from './pages';
-import { Hero, Photo, ProjectGrid } from './Projects';
+import { Photo } from './Photo';
+import { Gallery, Hero, Place, ProjectGrid } from './Projects';
 import Legal from './Legal';
+
+const { brand, home } = general;
+
+function Icon({ name, ...props }: { name: string } & LucideProps) {
+  const Symbol = icons[name] ?? icons.sun;
+  return <Symbol {...props} />;
+}
 
 function Logo() {
   return (
     <a className="brand" href="/">
-      <img src="/pvd.svg" alt="PVD Enginyeria" width="270" height="25" />
+      <img src={brand.logo} alt={brand.name} width={brand.width} height={brand.height} />
     </a>
   );
 }
@@ -84,10 +106,15 @@ function Footer() {
             <a href="/#serveis">Serveis</a>
             <a href="/projectes/">Projectes</a>
             <a href="/contacte/">Contacte</a>
+            {general.social.map((s) => (
+              <a key={s.url} href={s.url} rel="me noopener">
+                {s.name}
+              </a>
+            ))}
           </div>
         </div>
         <div className="footer-base">
-          <span>© PVD Enginyeria · Ripoll, Girona</span>
+          <span>{general.footer}</span>
           <div>
             <a href="/avis-legal/">Avís legal</a>
             <a href="/privacitat/">Privacitat i galetes</a>
@@ -110,11 +137,8 @@ function Contact({ full = false, note, subject }: { full?: boolean; note?: strin
       <div className="wrap">
         <div>
           <p className="eyebrow">Contacte</p>
-          <Heading>Estudiem el teu projecte?</Heading>
-          <p className="intro">
-            {note ||
-              'Explica’ns què vols fer i a quin municipi. Si tens fotos o dades de consum, les pots adjuntar al correu.'}
-          </p>
+          <Heading>{general.contactBlock.title}</Heading>
+          <p className="intro">{note || general.contactBlock.text}</p>
           <p className="location">
             <MapPin size={19} />
             {contact.address}
@@ -142,13 +166,13 @@ function Home() {
     <>
       <Hero />
       <section className="wrap section" id="serveis">
-        <p className="eyebrow">Serveis</p>
-        <h2>Solucions energètiques integrals</h2>
+        <p className="eyebrow">{home.servicesEyebrow}</p>
+        <h2>{home.servicesTitle}</h2>
         <div className="service-grid">
           {services.map((s) => (
             <a key={s.slug} href={servicePath(s)}>
               <div className="flex items-center justify-between">
-                <s.icon className="symbol" />
+                <Icon name={s.icon} className="symbol" />
                 <ArrowUpRight />
               </div>
               <h3>{s.name}</h3>
@@ -159,17 +183,16 @@ function Home() {
         <a className="follow" href="/contacte/">
           <Activity />
           <span>
-            <strong>Manteniment i monitorització</strong> · Revisem la producció i detectem incidències en
-            instal·lacions en servei.
+            <strong>{home.careTitle}</strong> · {home.careText}
           </span>
           <ArrowUpRight />
         </a>
       </section>
       <section className="mist section" id="installacions">
         <div className="wrap">
-          <p className="eyebrow">Obres de PVD</p>
+          <p className="eyebrow">{home.projectsEyebrow}</p>
           <div className="section-title">
-            <h2>Projectes destacats</h2>
+            <h2>{home.projectsTitle}</h2>
             <a href="/projectes/" className="more">
               Tots els projectes <ArrowRight />
             </a>
@@ -179,27 +202,18 @@ function Home() {
       </section>
       <section className="wrap section process" id="proces">
         <div className="frame">
-          <Photo p={projects[4]} card />
+          <Photo photo={home.processPhoto} card />
         </div>
         <div>
-          <p className="eyebrow">Com treballem</p>
-          <h2>De la primera visita a la posada en marxa</h2>
+          <p className="eyebrow">{home.processEyebrow}</p>
+          <h2>{home.processTitle}</h2>
           <ol>
-            <li>
-              <h3>Estudiem el consum</h3>
-              <p>
-                Revisem les factures i visitem l’emplaçament per saber què necessites i de quin espai
-                disposes.
-              </p>
-            </li>
-            <li>
-              <h3>Dissenyem i instal·lem</h3>
-              <p>Comparem alternatives, preparem el pressupost i ens encarreguem de l’execució de l’obra.</p>
-            </li>
-            <li>
-              <h3>Legalitzem i fem el seguiment</h3>
-              <p>Fem les proves, tramitem la documentació i t’ensenyem a controlar la instal·lació.</p>
-            </li>
+            {home.processSteps.map((step) => (
+              <li key={step.title}>
+                <h3>{step.title}</h3>
+                <p>{step.text}</p>
+              </li>
+            ))}
           </ol>
         </div>
       </section>
@@ -211,7 +225,9 @@ function Home() {
 }
 
 function ProjectPage({ p }: { p: Project }) {
-  const service = services.find((s) => s.slug === p.service)!;
+  const [main, ...rest] = p.specs;
+  const lead = rest.slice(0, 2);
+  const sheet = rest.slice(2);
   return (
     <>
       <article className="wrap section detail">
@@ -220,37 +236,84 @@ function ProjectPage({ p }: { p: Project }) {
           Tots els projectes
         </a>
         <div className="detail-grid">
-          <div className="frame">
-            <Photo p={p} />
+          <div>
+            <div className="frame">
+              <Photo photo={p.photo} />
+            </div>
+            <Place photo={p.photo} />
           </div>
           <div>
-            <p className="eyebrow">{p.category}</p>
+            <p className="eyebrow">Tipus de projecte</p>
             <h1>{p.name}</h1>
-            <p className="location">
-              <MapPin size={18} />
-              {p.town} · {p.region}
-            </p>
-            <div className="specs">
-              <strong>{p.power}</strong>
-              <span>{p.spec}</span>
-              <span>{p.extra}</span>
-            </div>
+            {main && (
+              <div className="specs">
+                <strong>{main.value}</strong>
+                {lead.map((s) => (
+                  <span key={s.label + s.value}>{s.value}</span>
+                ))}
+              </div>
+            )}
             <p>{p.text}</p>
-            <p>{p.detail}</p>
-            <a className="more" href={servicePath(service)}>
-              {service.name}
-              <ArrowRight />
-            </a>
+            {p.detail.split(/\n+/).map((text, i) => text && <p key={i}>{text}</p>)}
+            {sheet.length > 0 && (
+              <dl className="sheet">
+                {sheet.map((s) => (
+                  <div key={s.label + s.value}>
+                    <dt>{s.label}</dt>
+                    <dd>{s.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+            {servicesOf(p).map((service) => (
+              <a key={service.slug} className="more" href={servicePath(service)}>
+                {service.name}
+                <ArrowRight />
+              </a>
+            ))}
           </div>
         </div>
+        {p.gallery.length > 0 && (
+          <>
+            <h2 className="gallery-title">Instal·lacions que hem fet</h2>
+            <Gallery photos={p.gallery} />
+          </>
+        )}
       </article>
-      <Contact subject={p.name + ' a ' + p.town} />
+      <Contact subject={p.name} />
+      <div className="wrap more-services">
+        {projects
+          .filter((item) => item !== p)
+          .map((item) => (
+            <a key={item.slug} className="more" href={projectPath(item)}>
+              {item.name}
+              <ArrowUpRight />
+            </a>
+          ))}
+      </div>
     </>
   );
 }
 
 function ServicePage({ s }: { s: Service }) {
-  const project = projects.find((p) => p.id === s.project);
+  const [project, ...others] = projectsOf(s);
+  const photo = servicePhoto(s);
+  const frame = photo && (
+    <div className="frame">
+      <Photo photo={photo} />
+    </div>
+  );
+  const sample = project ? (
+    <a className="sample" href={projectPath(project)}>
+      {frame}
+      <span className="more">
+        {project.name}
+        <ArrowUpRight />
+      </span>
+    </a>
+  ) : (
+    <div className="sample">{frame}</div>
+  );
   return (
     <>
       <section className="mist">
@@ -266,19 +329,23 @@ function ServicePage({ s }: { s: Service }) {
               Demana pressupost <ArrowUpRight />
             </a>
           </div>
-          {project ? (
-            <a className="sample" href={projectPath(project)}>
-              <div className="frame">
-                <Photo p={project} />
-              </div>
-              <span className="more">
-                {project.name} · {project.town}
-                <ArrowUpRight />
-              </span>
-            </a>
-          ) : (
+          {!photo ? (
             <div className="diagram">
-              <s.icon strokeWidth={1} aria-hidden="true" />
+              <Icon name={s.icon} strokeWidth={1} aria-hidden="true" />
+            </div>
+          ) : others.length === 0 ? (
+            sample
+          ) : (
+            <div>
+              {sample}
+              <div className="samples">
+                {others.map((p) => (
+                  <a key={p.slug} className="more" href={projectPath(p)}>
+                    {p.name}
+                    <ArrowUpRight />
+                  </a>
+                ))}
+              </div>
             </div>
           )}
         </div>
@@ -286,7 +353,7 @@ function ServicePage({ s }: { s: Service }) {
       <section className="wrap section">
         <p className="eyebrow">Com treballem</p>
         <ol className="steps">
-          {s.steps.map(([title, text]) => (
+          {s.steps.map(({ title, text }) => (
             <li key={title}>
               <h2>{title}</h2>
               <p>{text}</p>
@@ -318,8 +385,9 @@ function Body({ page }: { page: Page }) {
     case '/projectes/':
       return (
         <section className="wrap section archive">
-          <p className="eyebrow">Obres de PVD</p>
+          <p className="eyebrow">{home.projectsEyebrow}</p>
           <h1>Projectes</h1>
+          <p className="lead">Tipus de projecte que fem, amb fotografies d’instal·lacions fetes per PVD.</p>
           <ProjectGrid />
         </section>
       );

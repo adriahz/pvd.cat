@@ -110,9 +110,9 @@ nav,
 .slide-row,
 .counter,
 .section-title,
-.meta,
+.project-name,
+.place,
 .follow,
-.filters,
 .footer-top,
 .footer-base,
 footer .wrap > div > div,
@@ -124,7 +124,7 @@ footer .wrap > div > div,
 .bar,
 .slide-row,
 .section-title,
-.meta,
+.project-name,
 .footer-top,
 .footer-base {
   justify-content: space-between;
@@ -254,7 +254,7 @@ nav .btn {
 .hero-photo img,
 .frame img {
   object-fit: cover;
-  object-position: center;
+  object-position: var(--focus, center);
   width: 100%;
   height: 100%;
 }
@@ -462,15 +462,22 @@ nav .btn {
 a:hover .frame img {
   transform: scale(1.035);
 }
-.meta {
-  font-weight: 620;
-  font-size: 0.82rem;
-  letter-spacing: 0.02em;
-  color: var(--blue);
-  margin: 19px 0 9px;
+.project-name {
+  gap: 12px;
+  margin-top: 19px;
 }
 .project p {
-  margin-top: 5px;
+  margin-top: 7px;
+  color: #455669;
+}
+.place {
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 0.86rem;
+  color: #48596a;
+}
+.place svg {
+  color: var(--blue);
 }
 .process,
 .service-head,
@@ -575,26 +582,11 @@ footer .wrap > div > div {
   color: #526071;
   font-size: 0.85rem;
 }
-.filters {
-  gap: 10px;
-  margin: 32px 0 40px;
-  flex-wrap: wrap;
+.archive .lead {
+  margin-top: 18px;
 }
-.filters button {
-  border: 1px solid #aec1c9;
-  border-radius: 40px;
-  padding: 10px 19px;
-  font-size: 0.92rem;
-  font-weight: 530;
-  min-height: 44px;
-}
-.filters button[aria-pressed='true'] {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: white;
-}
-.filters button:hover {
-  border-color: var(--ink);
+.archive .projects {
+  margin-top: 40px;
 }
 .detail-grid {
   grid-template-columns: 1.15fr 1fr;
@@ -632,8 +624,91 @@ footer .wrap > div > div {
 .detail-grid .more {
   margin-top: 18px;
 }
-.sample .more {
+.sample .more,
+.samples .more {
   margin-top: 16px;
+}
+.samples {
+  display: grid;
+}
+.sheet {
+  margin-top: 26px;
+  font-size: 0.93rem;
+}
+.sheet div {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.sheet div:first-child {
+  border-top: 1px solid var(--line);
+}
+.sheet dt {
+  color: #48596a;
+}
+.sheet dd {
+  text-align: right;
+  font-weight: 570;
+}
+.detail-grid .more {
+  margin-right: 22px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 2vw;
+  margin-top: 28px;
+}
+.gallery-title {
+  font-size: clamp(1.6rem, 2.2vw, 2.3rem);
+  margin-top: clamp(44px, 5vw, 76px);
+}
+.gallery .frame {
+  aspect-ratio: 1.46;
+}
+.gallery img {
+  max-height: none;
+  object-fit: cover;
+}
+.gallery a:hover img {
+  transform: scale(1.035);
+}
+.lightbox {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: auto;
+  max-width: 94vw;
+  max-height: 92vh;
+}
+.lightbox::backdrop {
+  background: #071524e6;
+}
+.lightbox img {
+  max-width: 94vw;
+  max-height: 86vh;
+  border-radius: 8px;
+}
+.lightbox .place {
+  color: white;
+  font-size: 0.95rem;
+}
+.lightbox .place svg {
+  color: var(--aqua);
+}
+.lightbox button {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 100%;
+  background: white;
+  color: var(--ink);
 }
 .diagram {
   display: grid;
@@ -735,7 +810,8 @@ footer .wrap > div > div {
   nav .btn {
     justify-content: space-between;
   }
-  .projects {
+  .projects,
+  .gallery {
     grid-template-columns: repeat(2, 1fr);
     column-gap: 24px;
   }
@@ -780,7 +856,10 @@ footer .wrap > div > div {
     width: 100%;
   }
   .hero-photo img {
-    object-position: 58% center;
+    object-position: var(--focus-m, var(--focus, 58% center));
+  }
+  .frame img {
+    object-position: var(--focus-m, var(--focus, center));
   }
   .hero .wrap {
     min-height: clamp(575px, 79svh, 740px);
@@ -894,13 +973,8 @@ footer .wrap > div > div {
   .process .frame {
     height: 235px;
   }
-  .filters button {
-    padding: 8px 13px;
-    font-size: 0.83rem;
-  }
-  .filters {
-    gap: 8px;
-    margin: 28px 0;
+  .archive .projects {
+    margin-top: 28px;
   }
   .location {
     font-size: 0.85rem;

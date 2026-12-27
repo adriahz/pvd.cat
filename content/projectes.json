@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "habitatges-unifamiliars",
+    "name": "Habitatges unifamiliars",
+    "specs": [
+      {
+        "label": "Modalitat",
+        "value": "Autoconsum"
+      }
+    ],
+    "text": "Autoconsum fotovoltaic a mida de cada casa, sobre la teulada, el porxo o una estructura al terreny.",
+    "detail": "Estudiem el consum, les ombres i l’orientació de cada vessant per decidir quants mòduls convenen.\nSi es vol guardar l’energia que sobra durant el dia, s’hi pot afegir una bateria.",
+    "photo": {
+      "alt": "Plaques negres sobre la coberta del porxo d’una masia de pedra a Ogassa",
+      "place": "Ogassa",
+      "files": [
+        [
+          640,
+          "/media/5-640.webp"
+        ],
+        [
+          1600,
+          "/media/5-1600.webp"
+        ]
+      ]
+    },
+    "gallery": [
+      {
+        "alt": "Camp de panells solars en una estructura a terra al costat d’un prat de Llaés",
+        "place": "Llaés",
+        "files": [
+          [
+            640,
+            "/media/3-640.webp"
+          ],
+          [
+            1600,
+            "/media/3-1600.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Inversor i quadres de protecció de la instal·lació de Montesquiu",
+        "place": "Montesquiu",
+        "files": [
+          [
+            640,
+            "/media/6-640.webp"
+          ],
+          [
+            1090,
+            "/media/6-1600.webp"
+          ]
+        ]
+      }
+    ],
+    "services": [
+      "fotovoltaica"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "autoconsum-compartit",
+    "name": "Autoconsum compartit",
+    "specs": [
+      {
+        "label": "Modalitat",
+        "value": "Autoconsum col·lectiu"
+      }
+    ],
+    "text": "Una sola instal·lació fotovoltaica reparteix l’energia entre diversos habitatges, negocis o equipaments.",
+    "detail": "Els participants acorden quina part de la producció correspon a cadascú, i la instal·lació es tramita com a autoconsum col·lectiu.",
+    "photo": {
+      "alt": "Vista aèria de les fileres de plaques sobre la coberta vermella del pavelló de Mieres",
+      "place": "Mieres",
+      "files": [
+        [
+          640,
+          "/media/1-640.webp"
+        ],
+        [
+          1280,
+          "/media/1-1600.webp"
+        ]
+      ]
+    },
+    "gallery": [],
+    "services": [
+      "fotovoltaica",
+      "fotovoltaica-industrial"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "masies-aillades",
+    "name": "Masies aïllades",
+    "specs": [
+      {
+        "label": "Modalitat",
+        "value": "Sense connexió a la xarxa"
+      }
+    ],
+    "text": "Electricitat per a finques sense connexió a la xarxa, amb mòduls fotovoltaics i bateries.",
+    "detail": "Els mòduls produeixen electricitat durant el dia i carreguen les bateries per cobrir les hores sense sol.\nL’autonomia depèn dels aparells que es fan servir i de la producció dels dies anteriors.",
+    "photo": {
+      "alt": "Mòduls sobre una teulada de teula amb la vall de Ripoll al fons",
+      "place": "Ripoll",
+      "files": [
+        [
+          640,
+          "/media/2-640.webp"
+        ],
+        [
+          1200,
+          "/media/2-1600.webp"
+        ]
+      ]
+    },
+    "gallery": [],
+    "services": [
+      "installacions-aillades"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "empreses-i-naus",
+    "name": "Empreses i naus",
+    "specs": [
+      {
+        "label": "Modalitat",
+        "value": "Autoconsum"
+      }
+    ],
+    "text": "Autoconsum per a tallers, naus i negocis, ajustat als horaris de l’activitat.",
+    "detail": "Una coberta gran pot admetre més plaques de les que el negoci aprofitarà durant la jornada. Comparem les lectures horàries amb la producció prevista per triar la potència.",
+    "photo": {
+      "alt": "Panells solars a la coberta de pissarra d’una fusteria i un habitatge a Ripoll",
+      "place": "Ripoll",
+      "files": [
+        [
+          640,
+          "/media/7-640.webp"
+        ],
+        [
+          1112,
+          "/media/7-1600.webp"
+        ]
+      ]
+    },
+    "gallery": [],
+    "services": [
+      "fotovoltaica-industrial"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "fotovoltaica-amb-bateria",
+    "name": "Fotovoltaica amb bateria",
+    "specs": [
+      {
+        "label": "Modalitat",
+        "value": "Autoconsum amb bateria"
+      }
+    ],
+    "text": "L’energia que sobra durant el dia es guarda per al vespre o per mantenir el subministrament durant una apagada.",
+    "detail": "En cas d’apagada, el sistema pot alimentar els circuits previstos per funcionar sense xarxa, dins dels límits de potència i energia disponibles.",
+    "photo": {
+      "alt": "Vista vertical de la coberta amb plaques fotovoltaiques d’un habitatge a Ripoll",
+      "place": "Ripoll",
+      "files": [
+        [
+          640,
+          "/media/4-640.webp"
+        ],
+        [
+          665,
+          "/media/4-1600.webp"
+        ]
+      ]
+    },
+    "gallery": [],
+    "services": [
+      "fotovoltaica",
+      "bateries"
+    ],
+    "featured": false
+  }
+]

@@ -21,6 +21,7 @@ for (const [path, html] of pages) {
   for (const [, url] of html.matchAll(/<a [^>]*href="([^"]*)"/g)) {
     assert(url && url !== '#', path);
     if (!url.startsWith('/') && !url.startsWith('#')) continue;
+    if (url.startsWith('/media/')) continue; // les fotos d’una galeria: es comproven a sota
     const [target, id] = url.split('#');
     assert(pages.has(target || path), path + ' -> ' + url);
     if (id) assert(pages.get(target || path).includes('id="' + id + '"'), path + ' -> ' + url);

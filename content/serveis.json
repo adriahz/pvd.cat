@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "fotovoltaica",
+    "name": "Fotovoltaica residencial",
+    "icon": "sun",
+    "summary": "Plaques solars per a cases, masies i comunitats de veïns.",
+    "intro": "Quantes plaques et convenen? Mirem a quines hores gastes electricitat i quina part del consum podràs cobrir directament amb el sol.",
+    "steps": [
+      {
+        "title": "Consum i coberta",
+        "text": "Estudiem la corba de consum, les ombres i l’orientació de cada vessant. Reservem espai per accedir als mòduls i fer-ne el manteniment."
+      },
+      {
+        "title": "Disseny i muntatge",
+        "text": "Comparem la producció prevista amb la demanda de casa teva. Triem els mòduls, l’inversor i les proteccions i instal·lem el conjunt."
+      },
+      {
+        "title": "Posada en marxa",
+        "text": "Comprovem la producció, tramitem la legalització i t’ensenyem a llegir a l’aplicació què consumeixes, què produeixes i què aboques a la xarxa."
+      }
+    ],
+    "ask": "Envia’ns una factura recent i una foto de la teulada. Si teniu previst instal·lar aerotèrmia o carregar un cotxe, explica’ns-ho també.",
+    "photo": null,
+    "projects": [
+      "habitatges-unifamiliars"
+    ]
+  },
+  {
+    "slug": "fotovoltaica-industrial",
+    "name": "Fotovoltaica industrial",
+    "icon": "factory",
+    "summary": "Autoconsum per a empreses, naus i equipaments municipals.",
+    "intro": "Ajustem la potència als horaris de l’activitat. Una coberta gran pot admetre més plaques de les que el negoci aprofitarà durant la jornada.",
+    "steps": [
+      {
+        "title": "Perfil de càrrega",
+        "text": "Creuem les lectures horàries amb la producció solar prevista. Tenim en compte torns, caps de setmana i aturades de temporada."
+      },
+      {
+        "title": "Connexió i execució",
+        "text": "Definim la distribució dels mòduls, el punt de connexió i les condicions d’injecció. Planifiquem els treballs amb l’equip de planta."
+      },
+      {
+        "title": "Seguiment",
+        "text": "Verifiquem les mesures i la regulació dels inversors. Deixem la monitorització en servei per detectar desviacions de producció."
+      }
+    ],
+    "ask": "Indica’ns el municipi, l’horari de treball i el consum anual. Si disposes de la corba de càrrega, la podem estudiar amb més detall.",
+    "photo": null,
+    "projects": [
+      "autoconsum-compartit"
+    ]
+  },
+  {
+    "slug": "aerotermia",
+    "name": "Aerotèrmia",
+    "icon": "thermometer",
+    "summary": "Calefacció i aigua calenta amb bomba de calor.",
+    "intro": "Abans de canviar la caldera, comprovem quanta calor perd l’habitatge i a quina temperatura han de treballar els radiadors els dies més freds.",
+    "steps": [
+      {
+        "title": "Demanda tèrmica",
+        "text": "Valorem el clima del municipi, l’aïllament, les estances que s’utilitzen i el consum de combustible dels darrers hiverns."
+      },
+      {
+        "title": "Radiadors o terra radiant",
+        "text": "Revisem la potència dels emissors, els cabals i la temperatura d’impulsió. Així podem valorar què es pot conservar i què cal adaptar."
+      },
+      {
+        "title": "Instal·lació i regulació",
+        "text": "Dimensionem la bomba de calor i l’acumulació d’aigua calenta. Ajustem la corba de calefacció i els horaris segons l’ús de la casa."
+      }
+    ],
+    "ask": "Explica’ns com escalfes ara la casa, quants metres quadrats utilitzes i quant gas, gasoil o llenya consumeixes a l’any.",
+    "photo": null,
+    "projects": []
+  },
+  {
+    "slug": "bateries",
+    "name": "Bateries",
+    "icon": "battery",
+    "summary": "Emmagatzematge d’excedents i alimentació de reserva.",
+    "intro": "Guardar energia per al vespre i mantenir el subministrament durant una apagada són dues necessitats diferents. Dissenyem el sistema segons el que vols cobrir.",
+    "steps": [
+      {
+        "title": "Excedent disponible",
+        "text": "Comparem l’energia que aboques a la xarxa amb la que compres quan es fa fosc, tant a l’estiu com a l’hivern."
+      },
+      {
+        "title": "Capacitat i potència",
+        "text": "Calculem quants kWh et convé guardar i quants kW necessiten els aparells que poden funcionar alhora. Comprovem la compatibilitat amb l’inversor."
+      },
+      {
+        "title": "Reserva en cas de tall",
+        "text": "Si vols tenir servei durant una apagada, definim els circuits prioritaris i provem la commutació amb la instal·lació en funcionament."
+      }
+    ],
+    "ask": "Envia’ns el model de l’inversor i una captura de la producció i el consum. Indica si necessites alimentació de reserva.",
+    "photo": null,
+    "projects": [
+      "fotovoltaica-amb-bateria"
+    ]
+  },
+  {
+    "slug": "installacions-aillades",
+    "name": "Instal·lacions aïllades",
+    "icon": "trees",
+    "summary": "Electricitat per a finques i habitatges sense connexió a la xarxa.",
+    "intro": "En una masia aïllada, la setmana amb menys sol pot condicionar tot el disseny. Partim dels consums que s’han de poder mantenir cada dia.",
+    "steps": [
+      {
+        "title": "Usos de la finca",
+        "text": "Distingim l’ús de cap de setmana de l’habitatge habitual. Identifiquem els consums continus i les arrencades de motors i bombes."
+      },
+      {
+        "title": "Autonomia",
+        "text": "Estudiem la producció d’hivern, les ombres del relleu i els dies de reserva. Dimensionem els panells, els inversors i les bateries en conjunt."
+      },
+      {
+        "title": "Suport i control",
+        "text": "Valorem la integració d’un grup electrogen i configurem els avisos de bateria baixa. Si hi ha connexió a internet, activem el seguiment remot."
+      }
+    ],
+    "ask": "Indica’ns on és la finca, quan hi viviu i quins equips hi ha connectats. Una llista amb les hores d’ús ja ens ajuda a començar.",
+    "photo": null,
+    "projects": [
+      "masies-aillades"
+    ]
+  },
+  {
+    "slug": "mobilitat-electrica",
+    "name": "Mobilitat elèctrica",
+    "icon": "cable",
+    "summary": "Punts de recàrrega amb control de potència i aprofitament solar.",
+    "intro": "Adaptem la càrrega del vehicle a la potència disponible a casa o a l’empresa i a les hores que el vehicle passa aparcat.",
+    "steps": [
+      {
+        "title": "Recorregut del cable",
+        "text": "Revisem el quadre, el comptador i la distància fins a la plaça. En aparcaments compartits, estudiem el pas per les zones comunes."
+      },
+      {
+        "title": "Gestió de potència",
+        "text": "Valorem la regulació dinàmica perquè el carregador s’adapti al consum de la resta de la instal·lació. Si tens plaques, estudiem la càrrega amb excedents."
+      },
+      {
+        "title": "Proves de càrrega",
+        "text": "Muntem el punt i les proteccions, comprovem el funcionament amb el vehicle i deixem configurats els horaris de recàrrega."
+      }
+    ],
+    "ask": "Digues quin vehicle tens, on aparques, quina potència tens contractada i a quina distància hi ha el comptador.",
+    "photo": null,
+    "projects": []
+  },
+  {
+    "slug": "enginyeria",
+    "name": "Enginyeria i legalització",
+    "icon": "clipboard",
+    "summary": "Projectes elèctrics, documentació tècnica i tràmits de posada en servei.",
+    "intro": "Treballem des de l’estudi inicial fins a la posada en servei, tant en instal·lacions noves com en ampliacions d’instal·lacions existents.",
+    "steps": [
+      {
+        "title": "Estudi de viabilitat",
+        "text": "Revisem les dades de partida, visitem l’emplaçament quan cal i comparem les alternatives tècniques i econòmiques."
+      },
+      {
+        "title": "Projecte i direcció",
+        "text": "Preparem els càlculs, els esquemes, els plànols i els amidaments. Coordinem l’execució i documentem els canvis d’obra."
+      },
+      {
+        "title": "Tramitació",
+        "text": "Identifiquem la documentació i els registres que corresponen a l’actuació i fem el seguiment dels tràmits amb l’administració i la distribuïdora."
+      }
+    ],
+    "ask": "Explica’ns què vols instal·lar o ampliar i en quina fase et trobes. Si ja disposes de plànols o esquemes, els revisarem.",
+    "photo": null,
+    "projects": [
+      "empreses-i-naus"
+    ]
+  },
+  {
+    "slug": "certificats-energetics-cae",
+    "name": "Certificats energètics i CAE",
+    "icon": "home",
+    "summary": "Certificació d’edificis i estudi de l’estalvi energètic de les obres.",
+    "intro": "El certificat d’eficiència energètica (CEE) qualifica l’edifici. Un certificat d’estalvi energètic (CAE) acredita estalvi d’energia final associat a una actuació concreta.",
+    "steps": [
+      {
+        "title": "Abans de l’obra",
+        "text": "Revisem l’estat inicial i les dades que cal conservar. Si tens previst substituir finestres o una caldera, és un bon moment per consultar-nos."
+      },
+      {
+        "title": "Certificació de l’edifici",
+        "text": "Recollim les característiques de l’envolupant i les instal·lacions, fem el càlcul energètic i gestionem el registre del certificat."
+      },
+      {
+        "title": "Valoració de l’estalvi",
+        "text": "Estudiem si l’actuació encaixa en el sistema de CAE i quines evidències cal aportar. L’estimació inicial queda subjecta a la verificació de l’expedient."
+      }
+    ],
+    "ask": "Indica si les obres estan previstes o ja s’han fet. Si tens el certificat anterior, ens servirà per començar.",
+    "photo": null,
+    "projects": []
+  }
+]

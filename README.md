@@ -16,11 +16,17 @@ Per editar amb recàrrega automàtica, utilitza `npm run dev`. Per comprovar els
 
 ## Contingut
 
-- A `src/content.ts` hi ha el contacte, els serveis i les fitxes dels projectes. Cada projecte té un identificador de foto, un nom de ruta i una referència al servei.
-- A `src/Projects.tsx` hi ha la selecció de portada i les amplades reals de les fotografies. A `public/media` hi ha les versions WebP petita i gran. Abans d’afegir una fotografia, verifica el permís de publicació i elimina metadades i dades identificatives.
-- A `src/Legal.tsx` hi ha l’avís legal i la política de privacitat. Cal revisar-los quan canviïn els proveïdors, el tractament de consultes o les dades del titular.
-- A `src/pages.ts` i `src/render.tsx` hi ha les rutes i les metadades. `scripts/generate.mjs` prepara les pàgines estàtiques i el mapa del web. `scripts/check.mjs` comprova els enllaços interns i el contingut generat.
+Tot el que es pot editar és a `content/*.json`, separat dels components visuals. Normalment no s’edita a mà: ho escriu la secció «Web PVD» de GestióFV.
+
+- `general.json` té el contacte, el logotip, les xarxes socials, els textos generals, l’avís legal, la privacitat i les metadades.
+- `portada.json` té el titular i les fotografies del carrusel.
+- `serveis.json` i `projectes.json` tenen les fitxes, en l’ordre en què es mostren.
+- `public/media` té les fotografies en WebP. Cada fotografia porta la llista de versions amb la seva amplada real i, si cal, el punt focal per a ordinador i per a mòbil.
+
+`scripts/validate.mjs` comprova el contingut abans de compilar. La llista de camps és tancada: un camp desconegut, una referència trencada, una fotografia amb metadades o un text que sembli una dada personal aturen la compilació.
+
+Els tipus són a `src/content.ts`, les rutes i les metadades a `src/pages.ts` i `src/render.tsx`. `scripts/generate.mjs` prepara les pàgines estàtiques, el mapa del web i `versio.json`, que identifica el contingut publicat. `scripts/check.mjs` comprova els enllaços interns i el contingut generat.
 
 ## Publicació
 
-El flux existent de GitHub Actions desplega el contingut de `dist` quan es modifica `main` o s’executa el flux manualment. Per preparar canvis sense publicar, treballa en una branca separada. El domini prové de `public/CNAME`.
+El flux existent de GitHub Actions desplega el contingut de `dist` quan es modifica `main` o s’executa el flux manualment. Cap altra branca no es desplega. El domini prové de `public/CNAME`.

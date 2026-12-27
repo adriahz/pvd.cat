@@ -1,6 +1,6 @@
 import { renderToString, renderToStaticMarkup } from 'react-dom/server';
 import App from './App';
-import { contact } from './content';
+import { contact, general, largest, servicePhoto } from './content';
 import { pages, getPage } from './pages';
 
 export const routes = [...pages.map((p) => p.path), '/404/'];
@@ -8,27 +8,28 @@ export function render(path: string) {
   const page = getPage(path);
   const origin = 'https://pvd.cat';
   const title = page.title + (path === '/' ? '' : ' | PVD Enginyeria');
-  const img = page.project?.id || page.service?.project || 7;
-  const image = origin + '/media/' + img + '-1600.webp';
+  const photo = page.project?.photo ?? (page.service && servicePhoto(page.service));
+  const image = origin + (photo ? largest(photo) : general.seo.image);
   const business = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    name: 'PVD Enginyeria',
+    name: general.brand.name,
     legalName: contact.company,
     url: origin,
     image,
-    logo: origin + '/pvd.svg',
+    logo: origin + general.brand.logo,
     telephone: contact.phone.slice(4),
     email: contact.email,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Ctra. de Barcelona, 51',
-      addressLocality: 'Ripoll',
-      postalCode: '17500',
-      addressRegion: 'Girona',
+      streetAddress: contact.street,
+      addressLocality: contact.town,
+      postalCode: contact.postalCode,
+      addressRegion: contact.region,
       addressCountry: 'ES',
     },
     areaServed: 'Catalunya',
+    ...(general.social.length > 0 && { sameAs: general.social.map((s) => s.url) }),
   };
   const head = renderToStaticMarkup(
     <>

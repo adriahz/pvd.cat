@@ -1,4 +1,12 @@
-import { projects, services, servicePath, projectPath, type Service, type Project } from './content';
+import {
+  general,
+  projects,
+  services,
+  servicePath,
+  projectPath,
+  type Service,
+  type Project,
+} from './content';
 
 export interface Page {
   path: string;
@@ -8,45 +16,23 @@ export interface Page {
   project?: Project;
 }
 
+const seo = general.seo;
 export const pages: Page[] = [
-  {
-    path: '/',
-    title: 'PVD Enginyeria | Fotovoltaica i aerotèrmia a Ripoll',
-    description:
-      'Des de Ripoll, dissenyem, instal·lem i legalitzem sistemes fotovoltaics, aerotèrmia, bateries i punts de recàrrega per a habitatges i empreses de Catalunya.',
-  },
-  {
-    path: '/projectes/',
-    title: 'Projectes d’energia solar a Catalunya',
-    description:
-      'Fotografies i dades de projectes residencials, industrials i municipals al Ripollès, la Garrotxa i Osona.',
-  },
-  {
-    path: '/contacte/',
-    title: 'Contacte i pressupostos a Ripoll',
-    description:
-      'Parla amb PVD Enginyeria per telèfon o correu per estudiar la teva instal·lació i demanar pressupost.',
-  },
-  {
-    path: '/avis-legal/',
-    title: 'Avís legal',
-    description: 'Identificació del titular i condicions d’ús del web de PVD Enginyeria.',
-  },
-  {
-    path: '/privacitat/',
-    title: 'Privacitat i galetes',
-    description: 'Com es tracten les dades de contacte i navegació a pvd.cat.',
-  },
+  { path: '/', ...seo.home },
+  { path: '/projectes/', ...seo.projects },
+  { path: '/contacte/', ...seo.contact },
+  { path: '/avis-legal/', ...seo.notice },
+  { path: '/privacitat/', ...seo.privacy },
   ...services.map((service) => ({
     path: servicePath(service),
-    title: service.name + ' a Ripoll',
-    description: service.summary + ' ' + service.ask,
+    title: service.seo?.title || service.name + ' a Ripoll',
+    description: service.seo?.description || service.summary + ' ' + service.ask,
     service,
   })),
   ...projects.map((project) => ({
     path: projectPath(project),
-    title: project.name + ' · ' + project.town + ' · ' + project.power,
-    description: project.text,
+    title: project.seo?.title || project.name + ': instal·lacions fetes',
+    description: project.seo?.description || project.text,
     project,
   })),
 ];
