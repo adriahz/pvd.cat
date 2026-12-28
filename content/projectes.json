@@ -1,0 +1,377 @@
+[
+  {
+    "slug": "habitatges-unifamiliars",
+    "name": "Habitatges unifamiliars",
+    "specs": [
+      {
+        "label": "Potència",
+        "value": "Fins a 10 kW"
+      },
+      {
+        "label": "Modalitat",
+        "value": "Autoconsum"
+      }
+    ],
+    "text": "Autoconsum fotovoltaic a mida de cada casa, sobre la teulada, el porxo o una estructura al terreny.",
+    "detail": "Estudiem el consum, les ombres i l’orientació de cada vessant per decidir quants mòduls convenen.\nSi es vol guardar l’energia que sobra durant el dia, s’hi pot afegir una bateria.",
+    "photo": {
+      "alt": "Instal·lació fotovoltaica a Campdevànol",
+      "place": "Campdevànol",
+      "files": [
+        [
+          640,
+          "/media/be98b7df05bf8741-640.webp"
+        ],
+        [
+          1280,
+          "/media/be98b7df05bf8741-1280.webp"
+        ]
+      ]
+    },
+    "gallery": [
+      {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/85319a458bdd472d-640.webp"
+          ],
+          [
+            1280,
+            "/media/85319a458bdd472d-1280.webp"
+          ],
+          [
+            1920,
+            "/media/85319a458bdd472d-1920.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/488e9f2fab159a1c-640.webp"
+          ],
+          [
+            1280,
+            "/media/488e9f2fab159a1c-1280.webp"
+          ],
+          [
+            1920,
+            "/media/488e9f2fab159a1c-1920.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Inversor i quadres de protecció de la instal·lació de Montesquiu",
+        "place": "Montesquiu",
+        "files": [
+          [
+            640,
+            "/media/6-640.webp"
+          ],
+          [
+            1090,
+            "/media/6-1600.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/59671698b758ee2a-640.webp"
+          ],
+          [
+            1280,
+            "/media/59671698b758ee2a-1280.webp"
+          ],
+          [
+            1536,
+            "/media/59671698b758ee2a-1536.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/8e51889950cbe27f-640.webp"
+          ],
+          [
+            1280,
+            "/media/8e51889950cbe27f-1280.webp"
+          ],
+          [
+            1920,
+            "/media/8e51889950cbe27f-1920.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/e34c8ce75d4d5e56-640.webp"
+          ],
+          [
+            1280,
+            "/media/e34c8ce75d4d5e56-1280.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/c6cf57a0841e72dd-640.webp"
+          ],
+          [
+            1280,
+            "/media/c6cf57a0841e72dd-1280.webp"
+          ],
+          [
+            1920,
+            "/media/c6cf57a0841e72dd-1920.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/9880559b3ff1320c-640.webp"
+          ],
+          [
+            1280,
+            "/media/9880559b3ff1320c-1280.webp"
+          ],
+          [
+            1920,
+            "/media/9880559b3ff1320c-1920.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/da46797e643024da-640.webp"
+          ],
+          [
+            1280,
+            "/media/da46797e643024da-1280.webp"
+          ],
+          [
+            1920,
+            "/media/da46797e643024da-1920.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Plaques negres sobre la coberta del porxo d’una masia de pedra a Ogassa",
+        "place": "Ogassa",
+        "files": [
+          [
+            640,
+            "/media/5-640.webp"
+          ],
+          [
+            1600,
+            "/media/5-1600.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Camp de panells solars en una estructura a terra al costat d’un prat de Llaés",
+        "place": "Llaés",
+        "files": [
+          [
+            640,
+            "/media/3-640.webp"
+          ],
+          [
+            1600,
+            "/media/3-1600.webp"
+          ]
+        ]
+      }
+    ],
+    "services": [
+      "fotovoltaica"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "autoconsum-compartit",
+    "name": "Autoconsum compartit",
+    "specs": [
+      {
+        "label": "Modalitat",
+        "value": "Autoconsum col·lectiu"
+      }
+    ],
+    "text": "Una sola instal·lació fotovoltaica reparteix l’energia entre diversos habitatges, negocis o equipaments.",
+    "detail": "Els participants acorden quina part de la producció correspon a cadascú, i la instal·lació es tramita com a autoconsum col·lectiu.",
+    "photo": {
+      "alt": "Vista aèria de les fileres de plaques sobre la coberta vermella del pavelló de Mieres",
+      "place": "Mieres",
+      "files": [
+        [
+          640,
+          "/media/1-640.webp"
+        ],
+        [
+          1280,
+          "/media/1-1600.webp"
+        ]
+      ]
+    },
+    "gallery": [],
+    "services": [
+      "fotovoltaica",
+      "fotovoltaica-industrial"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "masies-aillades",
+    "name": "Masies aïllades",
+    "specs": [
+      {
+        "label": "Potència",
+        "value": "15kW de potència"
+      },
+      {
+        "label": "Bateria",
+        "value": "30 kWh de bateria"
+      },
+      {
+        "label": "Mòduls",
+        "value": "30 mòduls"
+      }
+    ],
+    "text": "Aquesta masia funciona sense connexió a la xarxa. Els 30 mòduls fotovoltaics produeixen electricitat durant el dia i carreguen les bateries per cobrir les hores sense sol.",
+    "detail": "El sistema combina 15 kW de potència amb 30 kWh d’emmagatzematge. L’autonomia disponible depèn dels aparells que es fan servir i de la producció dels dies anteriors.",
+    "photo": {
+      "alt": "Instal·lació fotovoltaica a Sant Joan de les Abadesses",
+      "place": "Sant Joan de les Abadesses",
+      "files": [
+        [
+          640,
+          "/media/21829a64cc6684e0-640.webp"
+        ],
+        [
+          1280,
+          "/media/21829a64cc6684e0-1280.webp"
+        ],
+        [
+          1920,
+          "/media/21829a64cc6684e0-1920.webp"
+        ]
+      ]
+    },
+    "gallery": [
+      {
+        "alt": "Instal·lació fotovoltaica a Sant Joan de les Abadesses",
+        "place": "Sant Joan de les Abadesses",
+        "files": [
+          [
+            640,
+            "/media/4f21201cea5c88e1-640.webp"
+          ],
+          [
+            1280,
+            "/media/4f21201cea5c88e1-1280.webp"
+          ],
+          [
+            1920,
+            "/media/4f21201cea5c88e1-1920.webp"
+          ]
+        ]
+      }
+    ],
+    "services": [
+      "installacions-aillades"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "empreses-i-naus",
+    "name": "Empreses i naus",
+    "specs": [
+      {
+        "label": "Modalitat",
+        "value": "Autoconsum"
+      }
+    ],
+    "text": "Autoconsum per a tallers, naus i negocis, ajustat als horaris de l’activitat.",
+    "detail": "Una coberta gran pot admetre més plaques de les que el negoci aprofitarà durant la jornada. Comparem les lectures horàries amb la producció prevista per triar la potència.",
+    "photo": {
+      "alt": "Panells solars a la coberta de pissarra d’una fusteria i un habitatge a Ripoll",
+      "place": "Ripoll",
+      "files": [
+        [
+          640,
+          "/media/7-640.webp"
+        ],
+        [
+          1112,
+          "/media/7-1600.webp"
+        ]
+      ]
+    },
+    "gallery": [],
+    "services": [
+      "fotovoltaica-industrial"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "fotovoltaica-amb-bateria",
+    "name": "Fotovoltaica amb bateria",
+    "specs": [
+      {
+        "label": "Modalitat",
+        "value": "Autoconsum amb bateria"
+      }
+    ],
+    "text": "L’energia que sobra durant el dia es guarda per al vespre o per mantenir el subministrament durant una apagada.",
+    "detail": "En cas d’apagada, el sistema pot alimentar els circuits previstos per funcionar sense xarxa, dins dels límits de potència i energia disponibles.",
+    "photo": {
+      "alt": "Vista vertical de la coberta amb plaques fotovoltaiques d’un habitatge a Ripoll",
+      "place": "Ripoll",
+      "files": [
+        [
+          640,
+          "/media/4-640.webp"
+        ],
+        [
+          665,
+          "/media/4-1600.webp"
+        ]
+      ]
+    },
+    "gallery": [],
+    "services": [
+      "fotovoltaica",
+      "bateries"
+    ],
+    "featured": false
+  }
+]

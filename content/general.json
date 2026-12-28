@@ -1,0 +1,90 @@
+{
+  "brand": {
+    "name": "PVD Enginyeria",
+    "logo": "/pvd.svg",
+    "width": 270,
+    "height": 25
+  },
+  "contact": {
+    "tel": "972 604 330",
+    "phone": "+34972604330",
+    "email": "info@pvd.cat",
+    "street": "Ctra. de Barcelona, 51",
+    "postalCode": "17500",
+    "town": "Ripoll",
+    "region": "Girona",
+    "company": "Provide.app-Industria Connect 2019, SLU",
+    "nif": "B55344337"
+  },
+  "social": [],
+  "home": {
+    "servicesEyebrow": "Serveis",
+    "servicesTitle": "Solucions energètiques integrals",
+    "careTitle": "Manteniment i monitorització",
+    "careText": "Revisem la producció i detectem incidències en instal·lacions en servei.",
+    "projectsEyebrow": "Obres de PVD",
+    "projectsTitle": "Projectes destacats",
+    "processEyebrow": "Com treballem",
+    "processTitle": "De la primera visita a la posada en marxa",
+    "processSteps": [
+      {
+        "title": "Estudiem el consum",
+        "text": "Revisem les factures i visitem l’emplaçament per saber què necessites i de quin espai disposes."
+      },
+      {
+        "title": "Dissenyem i instal·lem",
+        "text": "Comparem alternatives, preparem el pressupost i ens encarreguem de l’execució de l’obra."
+      },
+      {
+        "title": "Legalitzem i fem el seguiment",
+        "text": "Fem les proves, tramitem la documentació i t’ensenyem a controlar la instal·lació."
+      }
+    ],
+    "processPhoto": {
+      "alt": "Camp de panells solars en una estructura a terra al costat d’un prat de Llaés",
+      "files": [
+        [
+          640,
+          "/media/3-640.webp"
+        ],
+        [
+          1600,
+          "/media/3-1600.webp"
+        ]
+      ]
+    }
+  },
+  "contactBlock": {
+    "title": "Estudiem el teu projecte?",
+    "text": "Explica’ns què vols fer i a quin municipi. Si tens fotos o dades de consum, les pots adjuntar al correu."
+  },
+  "footer": "© PVD Enginyeria · Ripoll, Girona",
+  "legal": {
+    "notice": "Registre Mercantil de Girona, tom 3243, foli 26, secció 8, full GI-65734, inscripció 1.\n\n## Continguts i projectes\n\nAquest web presenta els serveis de PVD Enginyeria. Les dades de cada projecte descriuen una instal·lació concreta. Per determinar les prestacions i el preu d’una altra instal·lació cal un estudi específic.\n\nEls textos, les imatges i les marques pertanyen als seus titulars. Si vols reutilitzar materials, posa’t en contacte amb nosaltres.\n\n## Dades personals\n\nConsulta la [política de privacitat i galetes](/privacitat/).",
+    "privacy": "## Quan ens contactes\n\nFem servir el nom, les dades de contacte i la informació que ens facilites per respondre’t i preparar el pressupost que ens demanis. La base és la gestió de les mesures prèvies a la contractació o, per a consultes generals, l’interès legítim a atendre-les.\n\nNecessitem un mitjà de contacte per poder respondre. Conservem la informació mentre atenem la consulta i, si escau, durant els terminis exigibles per obligacions legals o possibles reclamacions. Si ens envies una factura, pots tapar les dades bancàries.\n\n## Proveïdors i navegació\n\nEl web no instal·la galetes pròpies ni incorpora publicitat, analítica o formularis. Els enllaços de correu i telèfon obren l’aplicació del teu dispositiu.\n\nEls proveïdors d’allotjament i correu poden tractar les dades necessàries per prestar els seus serveis. GitHub Pages registra adreces IP per motius de seguretat. Consulta la [política de privacitat de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) per conèixer el tractament dels registres i les garanties de les transferències internacionals. També podem comunicar dades quan la llei ho exigeixi.\n\n## Els teus drets\n\nPots demanar accés, rectificació, supressió, oposició, limitació i portabilitat quan correspongui escrivint a {correu}. També pots presentar una reclamació a l’[Agència Espanyola de Protecció de Dades](https://www.aepd.es/)."
+  },
+  "seo": {
+    "home": {
+      "title": "PVD Enginyeria | Fotovoltaica i aerotèrmia a Ripoll",
+      "description": "Des de Ripoll, dissenyem, instal·lem i legalitzem sistemes fotovoltaics, aerotèrmia, bateries i punts de recàrrega per a habitatges i empreses de Catalunya."
+    },
+    "projects": {
+      "title": "Projectes d’energia solar a Catalunya",
+      "description": "Fotografies i dades de projectes residencials, industrials i municipals al Ripollès, la Garrotxa i Osona."
+    },
+    "contact": {
+      "title": "Contacte i pressupostos a Ripoll",
+      "description": "Parla amb PVD Enginyeria per telèfon o correu per estudiar la teva instal·lació i demanar pressupost."
+    },
+    "notice": {
+      "title": "Avís legal",
+      "description": "Identificació del titular i condicions d’ús del web de PVD Enginyeria."
+    },
+    "privacy": {
+      "title": "Privacitat i galetes",
+      "description": "Com es tracten les dades de contacte i navegació a pvd.cat."
+    },
+    "image": "/media/7-1600.webp"
+  },
+  "redirects": []
+}

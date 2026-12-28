@@ -1,0 +1,71 @@
+{
+  "eyebrow": "Enginyeria energètica · Ripoll",
+  "title": "Enginyeria i instal·lacions\nper a un futur *més eficient.*",
+  "intro": "Fotovoltaica, aerotèrmia i emmagatzematge.\nDissenyem, executem i legalitzem el teu projecte.",
+  "buttons": [
+    {
+      "text": "Demana pressupost",
+      "href": "/contacte/"
+    },
+    {
+      "text": "Veure projectes",
+      "href": "/projectes/"
+    }
+  ],
+  "slides": [
+    {
+      "photo": {
+        "alt": "Panells solars a la coberta de pissarra d’una fusteria i un habitatge a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/7-640.webp"
+          ],
+          [
+            1112,
+            "/media/7-1600.webp"
+          ]
+        ]
+      },
+      "project": "empreses-i-naus",
+      "text": ""
+    },
+    {
+      "photo": {
+        "alt": "Plaques negres sobre la coberta del porxo d’una masia de pedra a Ogassa",
+        "place": "Ogassa",
+        "files": [
+          [
+            640,
+            "/media/5-640.webp"
+          ],
+          [
+            1600,
+            "/media/5-1600.webp"
+          ]
+        ]
+      },
+      "project": "habitatges-unifamiliars",
+      "text": ""
+    },
+    {
+      "photo": {
+        "alt": "Vista aèria de les fileres de plaques sobre la coberta vermella del pavelló de Mieres",
+        "place": "Mieres",
+        "files": [
+          [
+            640,
+            "/media/1-640.webp"
+          ],
+          [
+            1280,
+            "/media/1-1600.webp"
+          ]
+        ]
+      },
+      "project": "autoconsum-compartit",
+      "text": ""
+    }
+  ]
+}

@@ -5,13 +5,16 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "validate": "node scripts/validate.mjs",
+    "build": "npm run validate && npm run typecheck && vite build && vite build --ssr src/render.tsx --outDir .ssr && node scripts/generate.mjs && node scripts/check.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit -p tsconfig.app.json"
+    "typecheck": "tsc --noEmit -p tsconfig.app.json",
+    "test": "npm run build && node --test scripts/*.test.mjs && npm run lint"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.57.4",
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource-variable/manrope": "^6.0.0",
     "lucide-react": "^0.344.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
