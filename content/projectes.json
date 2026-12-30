@@ -229,20 +229,53 @@
     "text": "Una sola instal·lació fotovoltaica reparteix l’energia entre diversos habitatges, negocis o equipaments.",
     "detail": "Els participants acorden quina part de la producció correspon a cadascú, i la instal·lació es tramita com a autoconsum col·lectiu.",
     "photo": {
-      "alt": "Vista aèria de les fileres de plaques sobre la coberta vermella del pavelló de Mieres",
-      "place": "Mieres",
+      "alt": "Instal·lació fotovoltaica a Ripoll",
+      "place": "Ripoll",
       "files": [
         [
           640,
-          "/media/1-640.webp"
+          "/media/a5b268f2d45be99d-640.webp"
         ],
         [
           1280,
-          "/media/1-1600.webp"
+          "/media/a5b268f2d45be99d-1280.webp"
         ]
       ]
     },
-    "gallery": [],
+    "gallery": [
+      {
+        "alt": "Vista aèria de les fileres de plaques sobre la coberta vermella del pavelló de Mieres",
+        "place": "Autoconsum compartit per la comunitat energètica de Mieres",
+        "files": [
+          [
+            640,
+            "/media/1-640.webp"
+          ],
+          [
+            1280,
+            "/media/1-1600.webp"
+          ]
+        ]
+      },
+      {
+        "alt": "Instal·lació fotovoltaica autoconsum compartit per la Diputació de Barcelona",
+        "place": "Vilanova de Sau",
+        "files": [
+          [
+            640,
+            "/media/131ac388d9af0e99-640.webp"
+          ],
+          [
+            1280,
+            "/media/131ac388d9af0e99-1280.webp"
+          ],
+          [
+            1920,
+            "/media/131ac388d9af0e99-1920.webp"
+          ]
+        ]
+      }
+    ],
     "services": [
       "fotovoltaica",
       "fotovoltaica-industrial"

@@ -1,7 +1,7 @@
 {
   "eyebrow": "Enginyeria energètica · Ripoll",
   "title": "Enginyeria i instal·lacions\nper a un futur *més eficient.*",
-  "intro": "Fotovoltaica, aerotèrmia i emmagatzematge.\nDissenyem, executem i legalitzem el teu projecte.",
+  "intro": "*Fotovoltaica, aerotèrmia i emmagatzematge.*\nDissenyem, executem i legalitzem el teu projecte perque aconsegueixis la *màxima autosuficiència.*",
   "buttons": [
     {
       "text": "Demana pressupost",
@@ -13,6 +13,24 @@
     }
   ],
   "slides": [
+    {
+      "photo": {
+        "alt": "Instal·lació fotovoltaica a Ripoll",
+        "place": "Ripoll",
+        "files": [
+          [
+            640,
+            "/media/2c8db54c4c648406-640.webp"
+          ],
+          [
+            1280,
+            "/media/2c8db54c4c648406-1280.webp"
+          ]
+        ]
+      },
+      "project": "habitatges-unifamiliars",
+      "text": "Instal·lació fotovoltaica autoconsum a Ripoll"
+    },
     {
       "photo": {
         "alt": "Panells solars a la coberta de pissarra d’una fusteria i un habitatge a Ripoll",
@@ -28,7 +46,7 @@
           ]
         ]
       },
-      "project": "empreses-i-naus",
+      "project": "autoconsum-compartit",
       "text": ""
     },
     {
@@ -46,7 +64,7 @@
           ]
         ]
       },
-      "project": "habitatges-unifamiliars",
+      "project": "masies-aillades",
       "text": ""
     },
     {
@@ -64,7 +82,7 @@
           ]
         ]
       },
-      "project": "autoconsum-compartit",
+      "project": "empreses-i-naus",
       "text": ""
     }
   ]
